@@ -317,6 +317,10 @@ public class CertInstaller extends Activity {
     private Dialog createPkcs12PasswordDialog() {
         View view = View.inflate(this, R.layout.password_dialog, null);
         mView.setView(view);
+        if (mView.getEmptyPasswordError()) {
+            mView.showError(R.string.password_empty_error);
+            mView.setEmptyPasswordError(false);
+        }
 
         String title = mCredentials.getName();
         title = TextUtils.isEmpty(title)
@@ -329,7 +333,8 @@ public class CertInstaller extends Activity {
                     public void onClick(DialogInterface dialog, int id) {
                         String password = mView.getText(R.id.credential_password);
                         if (TextUtils.isEmpty(password)) {
-                            mView.showError(R.string.password_empty_error);
+                            mView.setEmptyPasswordError(true);
+                            removeDialog(PKCS12_PASSWORD_DIALOG);
                             showDialog(PKCS12_PASSWORD_DIALOG);
                         } else {
                             mNextAction = new Pkcs12ExtractAction(password);

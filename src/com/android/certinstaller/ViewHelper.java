@@ -24,6 +24,7 @@ import android.widget.TextView;
  */
 class ViewHelper {
     private View mView;
+    private boolean mEmptyPasswordError;
 
     void setView(View view) {
         mView = view;
@@ -48,5 +49,13 @@ class ViewHelper {
     void setText(int viewId, int textId) {
         TextView v = (TextView) mView.findViewById(viewId);
         if (v != null) v.setText(textId);
+    }
+
+    void setEmptyPasswordError(boolean emptyPassword) {
+        mEmptyPasswordError = emptyPassword;
+    }
+
+    boolean getEmptyPasswordError() {
+        return mEmptyPasswordError;
     }
 }
