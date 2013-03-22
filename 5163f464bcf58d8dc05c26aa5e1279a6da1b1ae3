@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "SbrcMYoU",
+        "filename": "AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 4,
+      "author": {
+        "id": 1002975
+      },
+      "writtenOn": "2013-03-22T20:35:49Z",
+      "side": 1,
+      "message": "huh?? wonder why this is here",
+      "revId": "5163f464bcf58d8dc05c26aa5e1279a6da1b1ae3",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
