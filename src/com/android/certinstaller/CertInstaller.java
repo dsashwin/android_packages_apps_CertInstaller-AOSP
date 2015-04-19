@@ -127,6 +127,8 @@ public class CertInstaller extends Activity {
         } else {
             if (mNextAction != null) {
                 mNextAction.run(this);
+            } else {
+                mState = STATE_RUNNING;
             }
         }
     }
