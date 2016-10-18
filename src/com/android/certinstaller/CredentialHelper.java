@@ -29,6 +29,7 @@ import android.security.IKeyChainService;
 import android.text.Html;
 import android.text.TextUtils;
 import android.util.Log;
+import com.android.internal.widget.LockPatternUtils;
 import com.android.org.bouncycastle.asn1.ASN1InputStream;
 import com.android.org.bouncycastle.asn1.ASN1Sequence;
 import com.android.org.bouncycastle.asn1.DEROctetString;
@@ -310,6 +311,7 @@ class CredentialHelper {
     boolean installVpnAndAppsTrustAnchors(Context context, IKeyChainService keyChainService) {
         final TrustedCertificateStore trustedCertificateStore = new TrustedCertificateStore();
         final DevicePolicyManager dpm = context.getSystemService(DevicePolicyManager.class);
+        final boolean isSecure = new LockPatternUtils(context).isSecure(UserHandle.myUserId());
         for (X509Certificate caCert : mCaCerts) {
             byte[] bytes = null;
             try {
@@ -331,8 +333,11 @@ class CredentialHelper {
                     return false;
                 }
 
-                // Since the cert is installed by real user, the cert is approved by the user
-                dpm.approveCaCert(alias, UserHandle.myUserId(), true);
+                if (isSecure) {
+                    // Certificate is trusted and secured by a lock method. Mark the new certificate
+                    // as approved to stop SystemUI from warning about it.
+                    dpm.approveCaCert(alias, UserHandle.myUserId(), true);
+                }
             }
         }
         return true;
