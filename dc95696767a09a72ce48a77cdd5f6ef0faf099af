@@ -1,0 +1,119 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "cb669bd0_f0bc9d12",
+        "filename": "src/com/android/certinstaller/WiFiInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 21,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-11-11T19:22:53Z",
+      "side": 1,
+      "message": "Add a Javadoc to this",
+      "range": {
+        "startLine": 21,
+        "startChar": 0,
+        "endLine": 21,
+        "endChar": 44
+      },
+      "revId": "dc95696767a09a72ce48a77cdd5f6ef0faf099af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb669bd0_306375cc",
+        "filename": "src/com/android/certinstaller/WiFiInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 34,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-11-11T19:22:53Z",
+      "side": 1,
+      "message": "add javadoc",
+      "range": {
+        "startLine": 34,
+        "startChar": 4,
+        "endLine": 34,
+        "endChar": 49
+      },
+      "revId": "dc95696767a09a72ce48a77cdd5f6ef0faf099af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb669bd0_90728190",
+        "filename": "src/com/android/certinstaller/WiFiInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 64,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-11-11T19:22:53Z",
+      "side": 1,
+      "message": "add javadoc",
+      "range": {
+        "startLine": 64,
+        "startChar": 4,
+        "endLine": 64,
+        "endChar": 35
+      },
+      "revId": "dc95696767a09a72ce48a77cdd5f6ef0faf099af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb669bd0_f05e5d8c",
+        "filename": "src/com/android/certinstaller/WiFiInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-11-11T19:22:53Z",
+      "side": 1,
+      "message": "Too much indentation here I think... consult checkStyle.",
+      "range": {
+        "startLine": 83,
+        "startChar": 32,
+        "endLine": 83,
+        "endChar": 35
+      },
+      "revId": "dc95696767a09a72ce48a77cdd5f6ef0faf099af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
+        "uuid": "cb669bd0_b06f85a8",
+        "filename": "src/com/android/certinstaller/WiFiInstaller.java",
+        "patchSetId": 4
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1094298
+      },
+      "writtenOn": "2016-11-11T19:22:53Z",
+      "side": 1,
+      "message": "javadoc",
+      "range": {
+        "startLine": 136,
+        "startChar": 4,
+        "endLine": 136,
+        "endChar": 58
+      },
+      "revId": "dc95696767a09a72ce48a77cdd5f6ef0faf099af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
