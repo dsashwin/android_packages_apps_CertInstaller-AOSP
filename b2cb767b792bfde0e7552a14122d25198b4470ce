@@ -1,0 +1,96 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "bea56f50_40c5f3ca",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-02-23T17:04:45Z",
+      "side": 1,
+      "message": "nit: Does getContentResolver().openInputStream(uri) return an InputStream that returns a useful value from available()? If yes, then perhaps pass a capacity argument of Math.max(in.available(), defaultCapacity) where defaultCapacity is whatever ByteArrayOutputStream\u0027s default capacity currently is? In the common case, that could avoid needless copying or the buffer growing larger than it needs to.",
+      "range": {
+        "startLine": 135,
+        "startChar": 42,
+        "endLine": 135,
+        "endChar": 65
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a503d63b_80e2567a",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-02-23T17:04:45Z",
+      "side": 1,
+      "message": "nit: This is cargo culting, but libcore.io.Streams.copy() and Guava\u0027s ByteStreams.createBuffer() use 8192 bytes, so maybe we should do, too?",
+      "range": {
+        "startLine": 136,
+        "startChar": 33,
+        "endLine": 136,
+        "endChar": 37
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "03207edb_e0afbbc0",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-02-23T17:04:45Z",
+      "side": 1,
+      "message": "nit: I think it\u0027d be less surprising if MAXIMUM_CERT_SIZE was the max size still allowed, ie. use \u003e rather than \u003e\u003d here (the documentation would need to be updated correspondingly). Up to you.",
+      "range": {
+        "startLine": 142,
+        "startChar": 29,
+        "endLine": 142,
+        "endChar": 46
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "db6d97c0_76ae23bb",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1103203
+      },
+      "writtenOn": "2018-02-23T17:04:45Z",
+      "side": 1,
+      "message": "The kinds of Intents that this Activity handles, and specifically that the bytes read from intent.getData() are specifically a (single?) certificate, is not as obvious as I\u0027d like. Is that actually the case? If yes, please document at the top level, or else, change the identifier names.\n\nSpecifically, in the case here of WIFI_CONFIG (application/x-wifi-config), is the data actually a certificate? \"Wifi config\" sounds like something different from a certificate, so applying the same constant limit, with the name MAXIMUM_CERT_SIZE, doesn\u0027t sound appropriate?\n\nWe should probably either need to rename the readWithLimit() method and the MAXIMUM_CERT_SIZE constant to something more appropriate (eg. readIntentData() and MAX_INTENT_DATA_BYTES), or alternatively pass the limit as a parameter to that method, and then use two separate constants MAXIMUM_CERT_SIZE and MAXIMUM_WIFI_CONFIG_SIZE.",
+      "range": {
+        "startLine": 190,
+        "startChar": 12,
+        "endLine": 190,
+        "endChar": 44
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
