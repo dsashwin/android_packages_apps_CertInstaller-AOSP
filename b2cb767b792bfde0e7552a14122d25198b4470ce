@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "9c242752_68b3a2c6",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 135,
+      "author": {
+        "id": 1042885
+      },
+      "writtenOn": "2018-02-26T12:25:29Z",
+      "side": 1,
+      "message": "\u003e nit: Does getContentResolver().openInputStream(uri) return an\n \u003e InputStream that returns a useful value from available()? If yes,\n \u003e then perhaps pass a capacity argument of Math.max(in.available(),\n \u003e defaultCapacity) where defaultCapacity is whatever\n \u003e ByteArrayOutputStream\u0027s default capacity currently is? In the\n \u003e common case, that could avoid needless copying or the buffer\n \u003e growing larger than it needs to.\n\nWe might be able to (though openInputStream() has a bunch of code in it, so I don\u0027t know if we can guarantee it), but this isn\u0027t performance-sensitive code and I\u0027d rather prioritize simplicity.",
+      "parentUuid": "bea56f50_40c5f3ca",
+      "range": {
+        "startLine": 135,
+        "startChar": 42,
+        "endLine": 135,
+        "endChar": 65
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "a503d63b_80e2567a",
         "filename": "src/com/android/certinstaller/CertInstallerMain.java",
         "patchSetId": 1
@@ -36,6 +60,30 @@
       "writtenOn": "2018-02-23T17:04:45Z",
       "side": 1,
       "message": "nit: This is cargo culting, but libcore.io.Streams.copy() and Guava\u0027s ByteStreams.createBuffer() use 8192 bytes, so maybe we should do, too?",
+      "range": {
+        "startLine": 136,
+        "startChar": 33,
+        "endLine": 136,
+        "endChar": 37
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "52e69713_c8a9b811",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 136,
+      "author": {
+        "id": 1042885
+      },
+      "writtenOn": "2018-02-26T12:25:29Z",
+      "side": 1,
+      "message": "\u003e nit: This is cargo culting, but libcore.io.Streams.copy() and\n \u003e Guava\u0027s ByteStreams.createBuffer() use 8192 bytes, so maybe we\n \u003e should do, too?\n\nI cargo-culted this from libcore.io.Streams.readFully(), which what this method is replacing, so I figured I wouldn\u0027t mess with it.",
+      "parentUuid": "a503d63b_80e2567a",
       "range": {
         "startLine": 136,
         "startChar": 33,
@@ -71,6 +119,30 @@
     },
     {
       "key": {
+        "uuid": "4563f6bc_3cf2a1d0",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 142,
+      "author": {
+        "id": 1042885
+      },
+      "writtenOn": "2018-02-26T12:25:29Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "03207edb_e0afbbc0",
+      "range": {
+        "startLine": 142,
+        "startChar": 29,
+        "endLine": 142,
+        "endChar": 46
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "db6d97c0_76ae23bb",
         "filename": "src/com/android/certinstaller/CertInstallerMain.java",
         "patchSetId": 1
@@ -82,6 +154,30 @@
       "writtenOn": "2018-02-23T17:04:45Z",
       "side": 1,
       "message": "The kinds of Intents that this Activity handles, and specifically that the bytes read from intent.getData() are specifically a (single?) certificate, is not as obvious as I\u0027d like. Is that actually the case? If yes, please document at the top level, or else, change the identifier names.\n\nSpecifically, in the case here of WIFI_CONFIG (application/x-wifi-config), is the data actually a certificate? \"Wifi config\" sounds like something different from a certificate, so applying the same constant limit, with the name MAXIMUM_CERT_SIZE, doesn\u0027t sound appropriate?\n\nWe should probably either need to rename the readWithLimit() method and the MAXIMUM_CERT_SIZE constant to something more appropriate (eg. readIntentData() and MAX_INTENT_DATA_BYTES), or alternatively pass the limit as a parameter to that method, and then use two separate constants MAXIMUM_CERT_SIZE and MAXIMUM_WIFI_CONFIG_SIZE.",
+      "range": {
+        "startLine": 190,
+        "startChar": 12,
+        "endLine": 190,
+        "endChar": 44
+      },
+      "revId": "b2cb767b792bfde0e7552a14122d25198b4470ce",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "3f6169a2_b9caa1f1",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 190,
+      "author": {
+        "id": 1042885
+      },
+      "writtenOn": "2018-02-26T12:25:29Z",
+      "side": 1,
+      "message": "\u003e The kinds of Intents that this Activity handles, and specifically\n \u003e that the bytes read from intent.getData() are specifically a\n \u003e (single?) certificate, is not as obvious as I\u0027d like. Is that\n \u003e actually the case? If yes, please document at the top level, or\n \u003e else, change the identifier names.\n \u003e \n \u003e Specifically, in the case here of WIFI_CONFIG (application/x-wifi-config),\n \u003e is the data actually a certificate? \"Wifi config\" sounds like\n \u003e something different from a certificate, so applying the same\n \u003e constant limit, with the name MAXIMUM_CERT_SIZE, doesn\u0027t sound\n \u003e appropriate?\n \u003e \n \u003e We should probably either need to rename the readWithLimit() method\n \u003e and the MAXIMUM_CERT_SIZE constant to something more appropriate\n \u003e (eg. readIntentData() and MAX_INTENT_DATA_BYTES), or alternatively\n \u003e pass the limit as a parameter to that method, and then use two\n \u003e separate constants MAXIMUM_CERT_SIZE and MAXIMUM_WIFI_CONFIG_SIZE.\n\nLooks like the WiFi configs are a different kind of data structure, though of a similar size.  I\u0027ve changed the identifiers to be type-agnostic.",
+      "parentUuid": "db6d97c0_76ae23bb",
       "range": {
         "startLine": 190,
         "startChar": 12,
