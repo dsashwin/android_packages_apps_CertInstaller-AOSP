@@ -1,0 +1,8 @@
+Code-Review+2: Tobias Thierer <tobiast@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Verified+1: Adam Vartanian <flooey@google.com>
+Submitted-by: Adam Vartanian <flooey@google.com>
+Submitted-at: Tue, 27 Feb 2018 08:22:09 +0000
+Reviewed-on: https://android-review.googlesource.com/625867
+Project: platform/packages/apps/CertInstaller
+Branch: refs/heads/master
