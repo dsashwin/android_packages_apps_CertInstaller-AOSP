@@ -1,0 +1,9 @@
+Code-Review+1: Luca Stefani <luca.stefani.ge1@gmail.com>
+Code-Review+2: Rubin Xu <rubinxu@google.com>
+Autosubmit+1: Rubin Xu <rubinxu@google.com>
+Presubmit-Verified+1: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-by: Treehugger Robot <treehugger-gerrit@google.com>
+Submitted-at: Tue, 10 Sep 2019 12:08:49 +0000
+Reviewed-on: https://android-review.googlesource.com/c/platform/packages/apps/CertInstaller/+/1117274
+Project: platform/packages/apps/CertInstaller
+Branch: refs/heads/master
