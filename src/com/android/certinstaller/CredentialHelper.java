@@ -55,6 +55,7 @@ import java.util.ArrayList;
 import java.util.Enumeration;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
  * A helper class for accessing the raw data in the intent extra and handling
@@ -79,24 +80,16 @@ class CredentialHelper {
     CredentialHelper() {
     }
 
-    CredentialHelper(Intent intent) {
-        Bundle bundle = intent.getExtras();
-        if (bundle == null) {
-            return;
-        }
+    CredentialHelper(String name, int uid, int size, Map<String, byte[]> byteMap) {
+        if(byteMap == null) return;
 
-        String name = bundle.getString(KeyChain.EXTRA_NAME);
-        bundle.remove(KeyChain.EXTRA_NAME);
         if (name != null) {
             mName = name;
         }
-
-        mUid = bundle.getInt(Credentials.EXTRA_INSTALL_AS_UID, -1);
-        bundle.remove(Credentials.EXTRA_INSTALL_AS_UID);
-
-        Log.d(TAG, "# extras: " + bundle.size());
-        for (String key : bundle.keySet()) {
-            byte[] bytes = bundle.getByteArray(key);
+        mUid = uid;
+        Log.d(TAG, "# extras: " + size);
+        for (String key : byteMap.keySet()) {
+            byte[] bytes = byteMap.get(key);
             Log.d(TAG, "   " + key + ": " + ((bytes == null) ? -1 : bytes.length));
             mBundle.put(key, bytes);
         }
