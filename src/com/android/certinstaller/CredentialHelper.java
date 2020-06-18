@@ -17,7 +17,8 @@
 package com.android.certinstaller;
 
 import static android.security.KeyStore.UID_SELF;
-
+import android.annotation.NonNull;
+import android.annotation.Nullable;
 import android.app.KeyguardManager;
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
@@ -34,6 +35,7 @@ import android.text.Html;
 import android.text.TextUtils;
 import android.util.Log;
 
+import com.android.internal.annotations.VisibleForTesting;
 import com.android.org.bouncycastle.asn1.ASN1InputStream;
 import com.android.org.bouncycastle.asn1.ASN1Sequence;
 import com.android.org.bouncycastle.asn1.DEROctetString;
@@ -59,6 +61,7 @@ import java.util.ArrayList;
 import java.util.Enumeration;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
  * A helper class for accessing the raw data in the intent extra and handling
@@ -86,36 +89,24 @@ class CredentialHelper {
     CredentialHelper() {
     }
 
-    CredentialHelper(Intent intent) {
-        Bundle bundle = intent.getExtras();
-        if (bundle == null) {
-            return;
-        }
-
-        String name = bundle.getString(KeyChain.EXTRA_NAME);
-        bundle.remove(KeyChain.EXTRA_NAME);
+    CredentialHelper(@Nullable String name, int uid, @NonNull Map<String, byte[]> byteMap,
+            @Nullable String referrer, @Nullable String certUsageSelected) {
         if (name != null) {
             mName = name;
         }
 
-        String certUsageSelected = bundle.getString(Credentials.EXTRA_CERTIFICATE_USAGE);
-        bundle.remove(Credentials.EXTRA_CERTIFICATE_USAGE);
-        if (certUsageSelected != null) {
-            setCertUsageSelectedAndUid(certUsageSelected);
-        } else {
-            mUid = bundle.getInt(Credentials.EXTRA_INSTALL_AS_UID, -1);
-        }
-        bundle.remove(Credentials.EXTRA_INSTALL_AS_UID);
-
-        String referrer = bundle.getString(Intent.EXTRA_REFERRER);
-        bundle.remove(Intent.EXTRA_REFERRER);
         if (referrer != null) {
             mReferrer = referrer;
         }
 
-        Log.d(TAG, "# extras: " + bundle.size());
-        for (String key : bundle.keySet()) {
-            byte[] bytes = bundle.getByteArray(key);
+        if (certUsageSelected != null) {
+            setCertUsageSelectedAndUid(certUsageSelected);
+        } else {
+            mUid = uid;
+        }
+
+        for (String key : byteMap.keySet()) {
+            byte[] bytes = byteMap.get(key);
             Log.d(TAG, "   " + key + ": " + ((bytes == null) ? -1 : bytes.length));
             mBundle.put(key, bytes);
         }
@@ -474,5 +465,10 @@ class CredentialHelper {
 
     public String getReferrer() {
         return mReferrer;
+    }
+
+    @VisibleForTesting
+    public int getUid() {
+        return mUid;
     }
 }
