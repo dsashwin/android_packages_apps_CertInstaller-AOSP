@@ -1,0 +1,73 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "5fce4113_45688339",
+        "filename": "src/com/android/certinstaller/CertInstaller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-06-19T10:08:34Z",
+      "side": 1,
+      "message": "Use the non-arg constructor instead.",
+      "range": {
+        "startLine": 84,
+        "startChar": 44,
+        "endLine": 84,
+        "endChar": 60
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e3bb051_5e9838dc",
+        "filename": "src/com/android/certinstaller/CredentialHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-06-19T10:08:34Z",
+      "side": 1,
+      "message": "This argument is only used by the log statement, let\u0027s move that to the call site and remove this argument here.",
+      "range": {
+        "startLine": 83,
+        "startChar": 43,
+        "endLine": 83,
+        "endChar": 51
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "18c1a392_25e1a6e8",
+        "filename": "src/com/android/certinstaller/CredentialHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-06-19T10:08:34Z",
+      "side": 1,
+      "message": "Let\u0027s mark byteMap with @NonNull and get rid of this check.\n\nAlso, mark name with @Nullable.",
+      "range": {
+        "startLine": 84,
+        "startChar": 8,
+        "endLine": 84,
+        "endChar": 35
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
