@@ -16,6 +16,8 @@
 
 package com.android.certinstaller;
 
+import android.annotation.NonNull;
+import android.annotation.Nullable;
 import android.app.KeyguardManager;
 import android.app.admin.DevicePolicyManager;
 import android.content.ComponentName;
@@ -30,6 +32,7 @@ import android.security.IKeyChainService;
 import android.text.Html;
 import android.text.TextUtils;
 import android.util.Log;
+
 import com.android.org.bouncycastle.asn1.ASN1InputStream;
 import com.android.org.bouncycastle.asn1.ASN1Sequence;
 import com.android.org.bouncycastle.asn1.DEROctetString;
@@ -80,14 +83,11 @@ class CredentialHelper {
     CredentialHelper() {
     }
 
-    CredentialHelper(String name, int uid, int size, Map<String, byte[]> byteMap) {
-        if(byteMap == null) return;
-
+    CredentialHelper(@Nullable String name, int uid, @NonNull Map<String, byte[]> byteMap) {
         if (name != null) {
             mName = name;
         }
         mUid = uid;
-        Log.d(TAG, "# extras: " + size);
         for (String key : byteMap.keySet()) {
             byte[] bytes = byteMap.get(key);
             Log.d(TAG, "   " + key + ": " + ((bytes == null) ? -1 : bytes.length));

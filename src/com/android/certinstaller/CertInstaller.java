@@ -81,7 +81,7 @@ public class CertInstaller extends Activity {
         try {
             Bundle bundle = intent.getExtras();
             if (bundle == null) {
-                return new CredentialHelper(null, 0, 0, null);
+                return new CredentialHelper();
             } else {
                 String name = bundle.getString(KeyChain.EXTRA_NAME);
                 bundle.remove(KeyChain.EXTRA_NAME);
@@ -90,13 +90,14 @@ public class CertInstaller extends Activity {
                 bundle.remove(Credentials.EXTRA_INSTALL_AS_UID);
 
                 int size = bundle.size();
+                Log.d(TAG, "# extras: " + size);
 
                 Map<String, byte[]> byteMap = new HashMap<>();
                 for (String key : bundle.keySet()) {
                     byte[] bytes = bundle.getByteArray(key);
                     byteMap.put(key, bytes);
                 }
-                return new CredentialHelper(name, uid, size, byteMap);
+                return new CredentialHelper(name, uid, byteMap);
             }
         } catch (Throwable t) {
             Log.w(TAG, "createCredentialHelper", t);
