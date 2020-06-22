@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "5a0d0b24_e1366e2b",
+        "filename": "src/com/android/certinstaller/CertInstaller.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-06-22T09:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5fce4113_45688339",
+      "range": {
+        "startLine": 84,
+        "startChar": 44,
+        "endLine": 84,
+        "endChar": 60
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "5e3bb051_5e9838dc",
         "filename": "src/com/android/certinstaller/CredentialHelper.java",
         "patchSetId": 1
@@ -48,6 +72,30 @@
     },
     {
       "key": {
+        "uuid": "b8ba392e_43ef4726",
+        "filename": "src/com/android/certinstaller/CredentialHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-06-22T09:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "5e3bb051_5e9838dc",
+      "range": {
+        "startLine": 83,
+        "startChar": 43,
+        "endLine": 83,
+        "endChar": 51
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "18c1a392_25e1a6e8",
         "filename": "src/com/android/certinstaller/CredentialHelper.java",
         "patchSetId": 1
@@ -68,6 +116,30 @@
       "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "5e0fc311_c5dfaca5",
+        "filename": "src/com/android/certinstaller/CredentialHelper.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 84,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-06-22T09:19:57Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "18c1a392_25e1a6e8",
+      "range": {
+        "startLine": 84,
+        "startChar": 8,
+        "endLine": 84,
+        "endChar": 35
+      },
+      "revId": "32be58998d8f9e8c312f095f3b7c43c6117873af",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
