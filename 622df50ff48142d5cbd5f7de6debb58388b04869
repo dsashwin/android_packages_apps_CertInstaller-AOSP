@@ -1,0 +1,165 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "33040d88_e87a370d",
+        "filename": "/COMMIT_MSG",
+        "patchSetId": 7
+      },
+      "lineNbr": 9,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "parsing",
+      "range": {
+        "startLine": 9,
+        "startChar": 12,
+        "endLine": 9,
+        "endChar": 19
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "f7332f03_9108ae2c",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "2020",
+      "range": {
+        "startLine": 2,
+        "startChar": 17,
+        "endLine": 2,
+        "endChar": 21
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "df461797_40b1727c",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "remove",
+      "range": {
+        "startLine": 39,
+        "startChar": 0,
+        "endLine": 39,
+        "endChar": 50
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "25f3ed55_8411c5ea",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 43,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "remove, same below",
+      "range": {
+        "startLine": 43,
+        "startChar": 5,
+        "endLine": 43,
+        "endChar": 9
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9077a6fe_96cf166c",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 51,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "These variables are not generic enough that they need to be fields. Make them local variables within each test method.",
+      "range": {
+        "startLine": 44,
+        "startChar": 0,
+        "endLine": 51,
+        "endChar": 0
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9809b6a5_4d807798",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 63,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "instead of this, can you just call intent.putExtra(KeyChain.EXTRA_NAME, \u0027...\u0027). This is how normal app constructs intents with parameters.",
+      "range": {
+        "startLine": 63,
+        "startChar": 15,
+        "endLine": 63,
+        "endChar": 24
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "da72c918_ef201ee2",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 7
+      },
+      "lineNbr": 95,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-01T15:21:28Z",
+      "side": 1,
+      "message": "Make this return the constructed object so you don\u0027t need a class-wide field bundle.",
+      "range": {
+        "startLine": 95,
+        "startChar": 12,
+        "endLine": 95,
+        "endChar": 16
+      },
+      "revId": "622df50ff48142d5cbd5f7de6debb58388b04869",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
