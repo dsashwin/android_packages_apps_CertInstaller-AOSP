@@ -1,0 +1,113 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7e2d6e4c_2c22f39c",
+        "filename": "robotests/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2020-07-03T13:53:50Z",
+      "side": 1,
+      "message": "Nit: remove",
+      "range": {
+        "startLine": 2,
+        "startChar": 61,
+        "endLine": 2,
+        "endChar": 66
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "9027724d_5c7049d0",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2020-07-03T13:53:50Z",
+      "side": 1,
+      "message": "Nit: remove empty line",
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "19ffd422_97971be1",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2020-07-03T13:53:50Z",
+      "side": 1,
+      "message": "Nit: You could make this a global variable and initialize it in the setUp method.\n\nprivate Context mContext;\n\n@Before\npublic void setUp() {\n    mContext \u003d RuntimeEnvironment.application.getApplicationContext();\n}",
+      "range": {
+        "startLine": 44,
+        "startChar": 35,
+        "endLine": 44,
+        "endChar": 89
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "27f82b65_916006b2",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2020-07-03T13:53:50Z",
+      "side": 1,
+      "message": "Please use assertThat().isTrue() instead - you are using assertThat (truth) in the test above and assertTrue (junit) for this test.",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 18
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "ced334f2_c4142f95",
+        "filename": "src/com/android/certinstaller/CertInstaller.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1717283
+      },
+      "writtenOn": "2020-07-03T13:53:50Z",
+      "side": 1,
+      "message": "Looks like you will need to solve merge conflicts before submitting this CL. \nThere are merge conflicts in this class and CredentialHelper",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 26
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
