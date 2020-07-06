@@ -25,6 +25,30 @@
     },
     {
       "key": {
+        "uuid": "ab84bfa0_3ebe9912",
+        "filename": "robotests/Android.bp",
+        "patchSetId": 8
+      },
+      "lineNbr": 2,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-07-06T16:20:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "7e2d6e4c_2c22f39c",
+      "range": {
+        "startLine": 2,
+        "startChar": 61,
+        "endLine": 2,
+        "endChar": 66
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "9027724d_5c7049d0",
         "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
         "patchSetId": 8
@@ -39,6 +63,24 @@
       "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d1edef47_a48f5bac",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 39,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-07-06T16:20:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "9027724d_5c7049d0",
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     },
     {
       "key": {
@@ -65,6 +107,30 @@
     },
     {
       "key": {
+        "uuid": "bf4bb944_66c7ba9a",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 44,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-07-06T16:20:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "19ffd422_97971be1",
+      "range": {
+        "startLine": 44,
+        "startChar": 35,
+        "endLine": 44,
+        "endChar": 89
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "27f82b65_916006b2",
         "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
         "patchSetId": 8
@@ -88,6 +154,30 @@
     },
     {
       "key": {
+        "uuid": "a39e0ff6_10289669",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 78,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-07-06T16:20:55Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "27f82b65_916006b2",
+      "range": {
+        "startLine": 78,
+        "startChar": 8,
+        "endLine": 78,
+        "endChar": 18
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    },
+    {
+      "key": {
         "uuid": "ced334f2_c4142f95",
         "filename": "src/com/android/certinstaller/CertInstaller.java",
         "patchSetId": 8
@@ -99,6 +189,30 @@
       "writtenOn": "2020-07-03T13:53:50Z",
       "side": 1,
       "message": "Looks like you will need to solve merge conflicts before submitting this CL. \nThere are merge conflicts in this class and CredentialHelper",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 26
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "7b0dfc41_139c1554",
+        "filename": "src/com/android/certinstaller/CertInstaller.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1716061
+      },
+      "writtenOn": "2020-07-06T16:20:55Z",
+      "side": 1,
+      "message": "\u003e Looks like you will need to solve merge conflicts before submitting this CL. \n\u003e There are merge conflicts in this class and CredentialHelper\n\n@rubinxu has said the same and these are conflicts that I cannot solve myself due to access rights.",
+      "parentUuid": "ced334f2_c4142f95",
       "range": {
         "startLine": 31,
         "startChar": 0,
