@@ -1,0 +1,159 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "d8e16129_85109b80",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "what is -2?",
+      "range": {
+        "startLine": 52,
+        "startChar": 57,
+        "endLine": 52,
+        "endChar": 60
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d50b628f_a7c566eb",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 55,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "Credentials.CERTIFICATE_USAGE_WIFI",
+      "range": {
+        "startLine": 55,
+        "startChar": 61,
+        "endLine": 55,
+        "endChar": 67
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2af64e95_5dd8367d",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 57,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "nit: line too long.",
+      "range": {
+        "startLine": 57,
+        "startChar": 100,
+        "endLine": 57,
+        "endChar": 101
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "2a63944e_7147361a",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 66,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "Lets extract this to a common method, say \nCredentialHelper startActivityAndGetCredentialHelper(Intent intent) {}",
+      "range": {
+        "startLine": 59,
+        "startChar": 0,
+        "endLine": 66,
+        "endChar": 0
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "a460980d_986e042e",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 72,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "Credentials.CERTIFICATE_USAGE_WIFI",
+      "range": {
+        "startLine": 72,
+        "startChar": 60,
+        "endLine": 72,
+        "endChar": 66
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "d000a81e_46f96cab",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 111,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "Lets test the scenario that multiple keys were added to the bundle and verify we get both back in the end.",
+      "range": {
+        "startLine": 111,
+        "startChar": 0,
+        "endLine": 111,
+        "endChar": 44
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "96c51f46_2a47e3aa",
+        "filename": "src/com/android/certinstaller/CredentialHelper.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 92,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-20T11:35:12Z",
+      "side": 1,
+      "message": "Add some documentation here: mention that uid is ignored unless certUsageSelected is null (also, move the uid argument after certUsageSelected since they are related)\n\nMake the byteMap the first argument since it\u0027s compulsory (NonNull) while others are all optional (Nullable)",
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    }
+  ]
+}
