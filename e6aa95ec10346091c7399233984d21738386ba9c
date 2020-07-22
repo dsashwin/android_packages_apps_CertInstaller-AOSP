@@ -49,6 +49,30 @@
     },
     {
       "key": {
+        "uuid": "f59cdb09_57026d36",
+        "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
+        "patchSetId": 11
+      },
+      "lineNbr": 52,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-22T09:50:23Z",
+      "side": 1,
+      "message": "Let\u0027s use Process.INVALID_UID, put this line after EXTRA_CERTIFICATE_USAGE as they are related, and add a comment saying UID is ignored if EXTRA_CERTIFICATE_USAGE is provided. Also move the \"assertThat(helper.getUid()).\" line after \"assertThat(helper.getCertUsageSelected()).\"",
+      "parentUuid": "d920dee7_1ab7adf4",
+      "range": {
+        "startLine": 52,
+        "startChar": 57,
+        "endLine": 52,
+        "endChar": 60
+      },
+      "revId": "e6aa95ec10346091c7399233984d21738386ba9c",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": true
+    },
+    {
+      "key": {
         "uuid": "d50b628f_a7c566eb",
         "filename": "robotests/src/com/android/certinstaller/CertInstallerRoboTest.java",
         "patchSetId": 11
