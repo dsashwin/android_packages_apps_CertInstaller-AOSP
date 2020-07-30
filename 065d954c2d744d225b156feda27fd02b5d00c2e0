@@ -222,6 +222,30 @@
       "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
       "unresolved": true
+    },
+    {
+      "key": {
+        "uuid": "80cf7147_6ae6da5a",
+        "filename": "src/com/android/certinstaller/CertInstaller.java",
+        "patchSetId": 8
+      },
+      "lineNbr": 31,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2020-07-30T22:10:09Z",
+      "side": 1,
+      "message": "Resolving",
+      "parentUuid": "7b0dfc41_139c1554",
+      "range": {
+        "startLine": 31,
+        "startChar": 0,
+        "endLine": 31,
+        "endChar": 26
+      },
+      "revId": "065d954c2d744d225b156feda27fd02b5d00c2e0",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
     }
   ]
 }
