@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "b7b23fdb_ad5e18db",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1131829
+      },
+      "writtenOn": "2020-08-03T13:13:14Z",
+      "side": 1,
+      "message": "Thanks. \n\np.s. I don\u0027t think it needs 4 reviewers :)",
+      "revId": "11fe54dee8a8e2d6e395b697b12a93b658a41b2f",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889",
+      "unresolved": false
+    }
+  ]
+}
