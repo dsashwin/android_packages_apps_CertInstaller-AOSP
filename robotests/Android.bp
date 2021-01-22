@@ -2,6 +2,10 @@
 // CertInstaller Robolectric test target.                    #
 //############################################################
 
+package {
+    default_applicable_licenses: ["packages_apps_CertInstaller_license"],
+}
+
 android_robolectric_test {
     name: "CertInstallerRoboTests",
 
