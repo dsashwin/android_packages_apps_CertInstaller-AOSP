@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "3d0935e8_1732f034",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2021-01-26T12:40:38Z",
+      "side": 1,
+      "message": "The changes look OK, but I recall there were test failures related to the bouncycastle dependency not being picked up (http://b/151794089).\nI\u0027ll need to cherry-pick these CLs locally and see if the tests still pass.",
+      "revId": "23e6191f27331606efabb79fc38bc894688ac7b5",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
