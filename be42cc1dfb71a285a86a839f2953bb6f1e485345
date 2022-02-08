@@ -16,6 +16,23 @@
       "message": "Please help review, thx!",
       "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "19b91ee3_cae06fc8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1078064
+      },
+      "writtenOn": "2022-02-08T12:05:50Z",
+      "side": 1,
+      "message": "Will leave it to Alex for review. I\u0027m not sure returning without an exception is the right thing to do.",
+      "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
