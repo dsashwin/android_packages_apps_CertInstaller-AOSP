@@ -33,6 +33,24 @@
       "message": "Will leave it to Alex for review. I\u0027m not sure returning without an exception is the right thing to do.",
       "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "370f2033_6bd5c043",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1902133
+      },
+      "writtenOn": "2022-02-14T01:56:05Z",
+      "side": 1,
+      "message": "OK thx! With this patch, we can give user a toast to let him or her knows what happened, which should be a better experience. All the other is the same as before, including UI and logging.",
+      "parentUuid": "19b91ee3_cae06fc8",
+      "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
