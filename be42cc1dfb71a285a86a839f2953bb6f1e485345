@@ -68,6 +68,24 @@
       "message": "Hi, is there any update?",
       "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ba28b061_2706c7f8",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-03-10T09:56:27Z",
+      "side": 1,
+      "message": "Alex is OOO until next Tuesday. I\u0027ll let her comment once she is back.",
+      "parentUuid": "94160755_b6fa96c8",
+      "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
