@@ -185,6 +185,30 @@
       },
       "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "72043bd1_3e608679",
+        "filename": "src/com/android/certinstaller/CertInstallerMain.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 208,
+      "author": {
+        "id": 1059499
+      },
+      "writtenOn": "2022-03-25T10:07:07Z",
+      "side": 1,
+      "message": "Resolving.",
+      "parentUuid": "79b58b2d_34866c80",
+      "range": {
+        "startLine": 208,
+        "startChar": 22,
+        "endLine": 208,
+        "endChar": 62
+      },
+      "revId": "be42cc1dfb71a285a86a839f2953bb6f1e485345",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
