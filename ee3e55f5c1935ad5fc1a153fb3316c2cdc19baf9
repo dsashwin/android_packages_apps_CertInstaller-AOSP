@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "06d743c2_03f55ebf",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1957215
+      },
+      "writtenOn": "2023-12-13T02:51:51Z",
+      "side": 1,
+      "message": "Just a cherrypick from main to clean up /external/robolectric-shadow usages.",
+      "revId": "ee3e55f5c1935ad5fc1a153fb3316c2cdc19baf9",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
